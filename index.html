@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+  <style>
+    :root {
+      --bg-color: #fdfdfd;
+      --text-color: #111;
+      --accent-color: #ff6b81;
+    }
+
+    [data-theme="dark"] {
+      --bg-color: #111;
+      --text-color: #fdfdfd;
+      --accent-color: #ff6b81;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .bio {
+      margin-top: 50px;
+      font-size: 1.1rem;
+    }
+
+    .course {
+      margin-top: 3em; /* 3 spaces effect */
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .social-icons {
+      margin-top: 2em;
+      display: flex;
+      gap: 1.5em;
+      justify-content: center;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      color: var(--accent-color);
+      font-size: 1.5rem;
+      transition: transform 0.2s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+    }
+
+    .credit {
+      margin-top: 2em;
+      font-size: 0.9rem;
+      color: var(--accent-color);
+    }
+
+    .theme-switch {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: var(--accent-color);
+      border: none;
+      padding: 0.5em 1em;
+      border-radius: 20px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
